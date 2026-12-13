@@ -1,0 +1,3960 @@
+{
+ "gameId": "506641",
+ "date": "2026-12-12",
+ "tipoff": "17:05",
+ "home": {
+  "name": "A東京",
+  "teamId": "706",
+  "score": 78
+ },
+ "away": {
+  "name": "北海道",
+  "teamId": "702",
+  "score": 87
+ },
+ "status": "ok",
+ "anomalies": [],
+ "periodLength": 600,
+ "numPeriods": 4,
+ "periodLengths": [
+  600,
+  600,
+  600,
+  600
+ ],
+ "final": true,
+ "elapsedSec": 2400,
+ "truncated": null,
+ "teams": [
+  {
+   "name": "A東京",
+   "score": 78,
+   "players": [
+    {
+     "jersey": "1",
+     "name": "ホグ",
+     "totalSec": 1479,
+     "intervals": [
+      [
+       0,
+       331
+      ],
+      [
+       696,
+       1196
+      ],
+      [
+       1526,
+       2049
+      ],
+      [
+       2275,
+       2400
+      ]
+     ],
+     "plusMinus": -2
+    },
+    {
+     "jersey": "9",
+     "name": "安藤",
+     "totalSec": 1389,
+     "intervals": [
+      [
+       0,
+       331
+      ],
+      [
+       732,
+       1373
+      ],
+      [
+       1858,
+       2275
+      ]
+     ],
+     "plusMinus": -11
+    },
+    {
+     "jersey": "75",
+     "name": "小酒部",
+     "totalSec": 1382,
+     "intervals": [
+      [
+       0,
+       399
+      ],
+      [
+       732,
+       1075
+      ],
+      [
+       1200,
+       1373
+      ],
+      [
+       1933,
+       2400
+      ]
+     ],
+     "plusMinus": -21
+    },
+    {
+     "jersey": "22",
+     "name": "ロシター",
+     "totalSec": 1487,
+     "intervals": [
+      [
+       0,
+       447
+      ],
+      [
+       904,
+       1196
+      ],
+      [
+       1200,
+       1526
+      ],
+      [
+       1978,
+       2400
+      ]
+     ],
+     "plusMinus": -12
+    },
+    {
+     "jersey": "11",
+     "name": "ジョンソン",
+     "totalSec": 1812,
+     "intervals": [
+      [
+       0,
+       447
+      ],
+      [
+       844,
+       1858
+      ],
+      [
+       2049,
+       2400
+      ]
+     ],
+     "plusMinus": -8
+    },
+    {
+     "jersey": "2",
+     "name": "大倉",
+     "totalSec": 1006,
+     "intervals": [
+      [
+       331,
+       732
+      ],
+      [
+       1373,
+       1978
+      ]
+     ],
+     "plusMinus": 6
+    },
+    {
+     "jersey": "47",
+     "name": "オルブリッチ",
+     "totalSec": 1661,
+     "intervals": [
+      [
+       331,
+       904
+      ],
+      [
+       1075,
+       1696
+      ],
+      [
+       1933,
+       2400
+      ]
+     ],
+     "plusMinus": -16
+    },
+    {
+     "jersey": "17",
+     "name": "飯田",
+     "totalSec": 897,
+     "intervals": [
+      [
+       399,
+       732
+      ],
+      [
+       1196,
+       1200
+      ],
+      [
+       1373,
+       1933
+      ]
+     ],
+     "plusMinus": 12
+    },
+    {
+     "jersey": "5",
+     "name": "中村",
+     "totalSec": 249,
+     "intervals": [
+      [
+       447,
+       696
+      ]
+     ],
+     "plusMinus": 3
+    },
+    {
+     "jersey": "10",
+     "name": "バランスキー",
+     "totalSec": 638,
+     "intervals": [
+      [
+       447,
+       844
+      ],
+      [
+       1196,
+       1200
+      ],
+      [
+       1696,
+       1933
+      ]
+     ],
+     "plusMinus": 4
+    }
+   ],
+   "stints": [
+    {
+     "start": 0,
+     "end": 331,
+     "for": 12,
+     "against": 4,
+     "margin": 8,
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ]
+    },
+    {
+     "start": 331,
+     "end": 399,
+     "for": 0,
+     "against": 5,
+     "margin": -5,
+     "lineup": [
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      }
+     ]
+    },
+    {
+     "start": 399,
+     "end": 447,
+     "for": 2,
+     "against": 0,
+     "margin": 2,
+     "lineup": [
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      }
+     ]
+    },
+    {
+     "start": 447,
+     "end": 696,
+     "for": 10,
+     "against": 7,
+     "margin": 3,
+     "lineup": [
+      {
+       "jersey": "5",
+       "name": "中村"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      }
+     ]
+    },
+    {
+     "start": 696,
+     "end": 732,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      }
+     ]
+    },
+    {
+     "start": 732,
+     "end": 844,
+     "for": 0,
+     "against": 2,
+     "margin": -2,
+     "lineup": [
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      }
+     ]
+    },
+    {
+     "start": 844,
+     "end": 904,
+     "for": 3,
+     "against": 4,
+     "margin": -1,
+     "lineup": [
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ]
+    },
+    {
+     "start": 904,
+     "end": 1075,
+     "for": 6,
+     "against": 9,
+     "margin": -3,
+     "lineup": [
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ]
+    },
+    {
+     "start": 1075,
+     "end": 1196,
+     "for": 7,
+     "against": 7,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ]
+    },
+    {
+     "start": 1196,
+     "end": 1200,
+     "for": 1,
+     "against": 0,
+     "margin": 1,
+     "lineup": [
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ]
+    },
+    {
+     "start": 1200,
+     "end": 1373,
+     "for": 0,
+     "against": 10,
+     "margin": -10,
+     "lineup": [
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ]
+    },
+    {
+     "start": 1373,
+     "end": 1526,
+     "for": 6,
+     "against": 2,
+     "margin": 4,
+     "lineup": [
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      }
+     ]
+    },
+    {
+     "start": 1526,
+     "end": 1696,
+     "for": 6,
+     "against": 6,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      }
+     ]
+    },
+    {
+     "start": 1696,
+     "end": 1858,
+     "for": 9,
+     "against": 5,
+     "margin": 4,
+     "lineup": [
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      }
+     ]
+    },
+    {
+     "start": 1858,
+     "end": 1933,
+     "for": 0,
+     "against": 2,
+     "margin": -2,
+     "lineup": [
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      }
+     ]
+    },
+    {
+     "start": 1933,
+     "end": 1978,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      }
+     ]
+    },
+    {
+     "start": 1978,
+     "end": 2049,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      }
+     ]
+    },
+    {
+     "start": 2049,
+     "end": 2275,
+     "for": 11,
+     "against": 13,
+     "margin": -2,
+     "lineup": [
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ]
+    },
+    {
+     "start": 2275,
+     "end": 2400,
+     "for": 5,
+     "against": 11,
+     "margin": -6,
+     "lineup": [
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      }
+     ]
+    }
+   ],
+   "lineups": [
+    {
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ],
+     "sec": 502,
+     "for": 18,
+     "against": 13,
+     "margin": 5,
+     "stints": 2
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ],
+     "sec": 399,
+     "for": 11,
+     "against": 23,
+     "margin": -12,
+     "stints": 2
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "5",
+       "name": "中村"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      }
+     ],
+     "sec": 249,
+     "for": 10,
+     "against": 7,
+     "margin": 3,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      }
+     ],
+     "sec": 201,
+     "for": 8,
+     "against": 2,
+     "margin": 6,
+     "stints": 2
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      }
+     ],
+     "sec": 170,
+     "for": 6,
+     "against": 6,
+     "margin": 0,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      }
+     ],
+     "sec": 162,
+     "for": 9,
+     "against": 5,
+     "margin": 4,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      }
+     ],
+     "sec": 125,
+     "for": 5,
+     "against": 11,
+     "margin": -6,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ],
+     "sec": 121,
+     "for": 7,
+     "against": 7,
+     "margin": 0,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      }
+     ],
+     "sec": 112,
+     "for": 0,
+     "against": 2,
+     "margin": -2,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      }
+     ],
+     "sec": 75,
+     "for": 0,
+     "against": 2,
+     "margin": -2,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      }
+     ],
+     "sec": 71,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "22",
+       "name": "ロシター"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      },
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      }
+     ],
+     "sec": 68,
+     "for": 0,
+     "against": 5,
+     "margin": -5,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ],
+     "sec": 60,
+     "for": 3,
+     "against": 4,
+     "margin": -1,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "75",
+       "name": "小酒部"
+      }
+     ],
+     "sec": 45,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "大倉"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "1",
+       "name": "ホグ"
+      }
+     ],
+     "sec": 36,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "10",
+       "name": "バランスキー"
+      },
+      {
+       "jersey": "17",
+       "name": "飯田"
+      },
+      {
+       "jersey": "9",
+       "name": "安藤"
+      },
+      {
+       "jersey": "47",
+       "name": "オルブリッチ"
+      },
+      {
+       "jersey": "11",
+       "name": "ジョンソン"
+      }
+     ],
+     "sec": 4,
+     "for": 1,
+     "against": 0,
+     "margin": 1,
+     "stints": 1
+    }
+   ]
+  },
+  {
+   "name": "北海道",
+   "score": 87,
+   "players": [
+    {
+     "jersey": "7",
+     "name": "ボールデン",
+     "totalSec": 1702,
+     "intervals": [
+      [
+       0,
+       235
+      ],
+      [
+       331,
+       600
+      ],
+      [
+       735,
+       1526
+      ],
+      [
+       1696,
+       1978
+      ],
+      [
+       2275,
+       2400
+      ]
+     ],
+     "plusMinus": 11
+    },
+    {
+     "jersey": "15",
+     "name": "島谷",
+     "totalSec": 1034,
+     "intervals": [
+      [
+       0,
+       252
+      ],
+      [
+       829,
+       1014
+      ],
+      [
+       1200,
+       1526
+      ],
+      [
+       1800,
+       2071
+      ]
+     ],
+     "plusMinus": 3
+    },
+    {
+     "jersey": "2",
+     "name": "ラモス",
+     "totalSec": 1770,
+     "intervals": [
+      [
+       0,
+       331
+      ],
+      [
+       532,
+       956
+      ],
+      [
+       1105,
+       1576
+      ],
+      [
+       1761,
+       2275
+      ],
+      [
+       2326,
+       2329
+      ],
+      [
+       2373,
+       2400
+      ]
+     ],
+     "plusMinus": 10
+    },
+    {
+     "jersey": "3",
+     "name": "クラーク",
+     "totalSec": 1827,
+     "intervals": [
+      [
+       0,
+       331
+      ],
+      [
+       447,
+       735
+      ],
+      [
+       1014,
+       1696
+      ],
+      [
+       1754,
+       1858
+      ],
+      [
+       1978,
+       2400
+      ]
+     ],
+     "plusMinus": 3
+    },
+    {
+     "jersey": "30",
+     "name": "富永",
+     "totalSec": 1746,
+     "intervals": [
+      [
+       0,
+       399
+      ],
+      [
+       628,
+       1191
+      ],
+      [
+       1196,
+       1248
+      ],
+      [
+       1526,
+       1999
+      ],
+      [
+       2111,
+       2326
+      ],
+      [
+       2329,
+       2373
+      ]
+     ],
+     "plusMinus": 1
+    },
+    {
+     "jersey": "21",
+     "name": "ハーラー",
+     "totalSec": 1240,
+     "intervals": [
+      [
+       235,
+       447
+      ],
+      [
+       600,
+       858
+      ],
+      [
+       1526,
+       1754
+      ],
+      [
+       1858,
+       2400
+      ]
+     ],
+     "plusMinus": 9
+    },
+    {
+     "jersey": "12",
+     "name": "市場",
+     "totalSec": 965,
+     "intervals": [
+      [
+       252,
+       532
+      ],
+      [
+       1014,
+       1200
+      ],
+      [
+       1526,
+       1696
+      ],
+      [
+       2071,
+       2400
+      ]
+     ],
+     "plusMinus": 11
+    },
+    {
+     "jersey": "24",
+     "name": "松崎",
+     "totalSec": 321,
+     "intervals": [
+      [
+       331,
+       532
+      ],
+      [
+       1576,
+       1696
+      ]
+     ],
+     "plusMinus": -1
+    },
+    {
+     "jersey": "6",
+     "name": "菊地",
+     "totalSec": 619,
+     "intervals": [
+      [
+       399,
+       628
+      ],
+      [
+       1248,
+       1526
+      ],
+      [
+       1999,
+       2111
+      ]
+     ],
+     "plusMinus": -3
+    },
+    {
+     "jersey": "16",
+     "name": "大崎",
+     "totalSec": 401,
+     "intervals": [
+      [
+       532,
+       829
+      ],
+      [
+       1696,
+       1800
+      ]
+     ],
+     "plusMinus": -5
+    },
+    {
+     "jersey": "8",
+     "name": "木林",
+     "totalSec": 156,
+     "intervals": [
+      [
+       858,
+       1014
+      ]
+     ],
+     "plusMinus": 1
+    },
+    {
+     "jersey": "1",
+     "name": "関野",
+     "totalSec": 219,
+     "intervals": [
+      [
+       956,
+       1105
+      ],
+      [
+       1191,
+       1196
+      ],
+      [
+       1696,
+       1761
+      ]
+     ],
+     "plusMinus": 5
+    }
+   ],
+   "stints": [
+    {
+     "start": 0,
+     "end": 235,
+     "for": 2,
+     "against": 10,
+     "margin": -8,
+     "lineup": [
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ]
+    },
+    {
+     "start": 235,
+     "end": 252,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      }
+     ]
+    },
+    {
+     "start": 252,
+     "end": 331,
+     "for": 2,
+     "against": 2,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      }
+     ]
+    },
+    {
+     "start": 331,
+     "end": 399,
+     "for": 5,
+     "against": 0,
+     "margin": 5,
+     "lineup": [
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "24",
+       "name": "松崎"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ]
+    },
+    {
+     "start": 399,
+     "end": 447,
+     "for": 0,
+     "against": 2,
+     "margin": -2,
+     "lineup": [
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "24",
+       "name": "松崎"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "6",
+       "name": "菊地"
+      }
+     ]
+    },
+    {
+     "start": 447,
+     "end": 532,
+     "for": 0,
+     "against": 2,
+     "margin": -2,
+     "lineup": [
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "24",
+       "name": "松崎"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ]
+    },
+    {
+     "start": 532,
+     "end": 600,
+     "for": 5,
+     "against": 2,
+     "margin": 3,
+     "lineup": [
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      }
+     ]
+    },
+    {
+     "start": 600,
+     "end": 628,
+     "for": 0,
+     "against": 3,
+     "margin": -3,
+     "lineup": [
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      }
+     ]
+    },
+    {
+     "start": 628,
+     "end": 735,
+     "for": 2,
+     "against": 3,
+     "margin": -1,
+     "lineup": [
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ]
+    },
+    {
+     "start": 735,
+     "end": 829,
+     "for": 2,
+     "against": 0,
+     "margin": 2,
+     "lineup": [
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ]
+    },
+    {
+     "start": 829,
+     "end": 858,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ]
+    },
+    {
+     "start": 858,
+     "end": 956,
+     "for": 4,
+     "against": 3,
+     "margin": 1,
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "8",
+       "name": "木林"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ]
+    },
+    {
+     "start": 956,
+     "end": 1014,
+     "for": 4,
+     "against": 4,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "8",
+       "name": "木林"
+      },
+      {
+       "jersey": "1",
+       "name": "関野"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ]
+    },
+    {
+     "start": 1014,
+     "end": 1105,
+     "for": 7,
+     "against": 4,
+     "margin": 3,
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "関野"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ]
+    },
+    {
+     "start": 1105,
+     "end": 1191,
+     "for": 2,
+     "against": 5,
+     "margin": -3,
+     "lineup": [
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ]
+    },
+    {
+     "start": 1191,
+     "end": 1196,
+     "for": 3,
+     "against": 0,
+     "margin": 3,
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "関野"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ]
+    },
+    {
+     "start": 1196,
+     "end": 1200,
+     "for": 0,
+     "against": 1,
+     "margin": -1,
+     "lineup": [
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ]
+    },
+    {
+     "start": 1200,
+     "end": 1248,
+     "for": 3,
+     "against": 0,
+     "margin": 3,
+     "lineup": [
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ]
+    },
+    {
+     "start": 1248,
+     "end": 1526,
+     "for": 9,
+     "against": 6,
+     "margin": 3,
+     "lineup": [
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ]
+    },
+    {
+     "start": 1526,
+     "end": 1576,
+     "for": 2,
+     "against": 0,
+     "margin": 2,
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ]
+    },
+    {
+     "start": 1576,
+     "end": 1696,
+     "for": 4,
+     "against": 6,
+     "margin": -2,
+     "lineup": [
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "24",
+       "name": "松崎"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ]
+    },
+    {
+     "start": 1696,
+     "end": 1754,
+     "for": 2,
+     "against": 4,
+     "margin": -2,
+     "lineup": [
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "1",
+       "name": "関野"
+      },
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ]
+    },
+    {
+     "start": 1754,
+     "end": 1761,
+     "for": 1,
+     "against": 0,
+     "margin": 1,
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "関野"
+      },
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ]
+    },
+    {
+     "start": 1761,
+     "end": 1800,
+     "for": 0,
+     "against": 5,
+     "margin": -5,
+     "lineup": [
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      }
+     ]
+    },
+    {
+     "start": 1800,
+     "end": 1858,
+     "for": 2,
+     "against": 0,
+     "margin": 2,
+     "lineup": [
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      }
+     ]
+    },
+    {
+     "start": 1858,
+     "end": 1978,
+     "for": 2,
+     "against": 0,
+     "margin": 2,
+     "lineup": [
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      }
+     ]
+    },
+    {
+     "start": 1978,
+     "end": 1999,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ]
+    },
+    {
+     "start": 1999,
+     "end": 2071,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "lineup": [
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ]
+    },
+    {
+     "start": 2071,
+     "end": 2111,
+     "for": 2,
+     "against": 4,
+     "margin": -2,
+     "lineup": [
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      }
+     ]
+    },
+    {
+     "start": 2111,
+     "end": 2275,
+     "for": 11,
+     "against": 7,
+     "margin": 4,
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      }
+     ]
+    },
+    {
+     "start": 2275,
+     "end": 2326,
+     "for": 0,
+     "against": 3,
+     "margin": -3,
+     "lineup": [
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ]
+    },
+    {
+     "start": 2326,
+     "end": 2329,
+     "for": 3,
+     "against": 0,
+     "margin": 3,
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ]
+    },
+    {
+     "start": 2329,
+     "end": 2373,
+     "for": 3,
+     "against": 2,
+     "margin": 1,
+     "lineup": [
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ]
+    },
+    {
+     "start": 2373,
+     "end": 2400,
+     "for": 5,
+     "against": 0,
+     "margin": 5,
+     "lineup": [
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      }
+     ]
+    }
+   ],
+   "lineups": [
+    {
+     "lineup": [
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ],
+     "sec": 341,
+     "for": 7,
+     "against": 10,
+     "margin": -3,
+     "stints": 3
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      }
+     ],
+     "sec": 293,
+     "for": 15,
+     "against": 9,
+     "margin": 6,
+     "stints": 3
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ],
+     "sec": 278,
+     "for": 9,
+     "against": 6,
+     "margin": 3,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ],
+     "sec": 149,
+     "for": 2,
+     "against": 0,
+     "margin": 2,
+     "stints": 2
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "24",
+       "name": "松崎"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ],
+     "sec": 120,
+     "for": 4,
+     "against": 6,
+     "margin": -2,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ],
+     "sec": 107,
+     "for": 2,
+     "against": 3,
+     "margin": -1,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "8",
+       "name": "木林"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ],
+     "sec": 98,
+     "for": 4,
+     "against": 3,
+     "margin": 1,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ],
+     "sec": 95,
+     "for": 3,
+     "against": 5,
+     "margin": -2,
+     "stints": 2
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ],
+     "sec": 94,
+     "for": 2,
+     "against": 0,
+     "margin": 2,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "関野"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ],
+     "sec": 91,
+     "for": 7,
+     "against": 4,
+     "margin": 3,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ],
+     "sec": 90,
+     "for": 2,
+     "against": 6,
+     "margin": -4,
+     "stints": 2
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "24",
+       "name": "松崎"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ],
+     "sec": 85,
+     "for": 0,
+     "against": 2,
+     "margin": -2,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ],
+     "sec": 72,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "24",
+       "name": "松崎"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ],
+     "sec": 68,
+     "for": 5,
+     "against": 0,
+     "margin": 5,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      }
+     ],
+     "sec": 68,
+     "for": 5,
+     "against": 2,
+     "margin": 3,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "8",
+       "name": "木林"
+      },
+      {
+       "jersey": "1",
+       "name": "関野"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ],
+     "sec": 58,
+     "for": 4,
+     "against": 4,
+     "margin": 0,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "1",
+       "name": "関野"
+      },
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ],
+     "sec": 58,
+     "for": 2,
+     "against": 4,
+     "margin": -2,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "24",
+       "name": "松崎"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "6",
+       "name": "菊地"
+      }
+     ],
+     "sec": 48,
+     "for": 0,
+     "against": 2,
+     "margin": -2,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      }
+     ],
+     "sec": 40,
+     "for": 2,
+     "against": 4,
+     "margin": -2,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      }
+     ],
+     "sec": 39,
+     "for": 0,
+     "against": 5,
+     "margin": -5,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "15",
+       "name": "島谷"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      }
+     ],
+     "sec": 38,
+     "for": 0,
+     "against": 0,
+     "margin": 0,
+     "stints": 2
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      }
+     ],
+     "sec": 30,
+     "for": 8,
+     "against": 0,
+     "margin": 8,
+     "stints": 2
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "6",
+       "name": "菊地"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "21",
+       "name": "ハーラー"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      }
+     ],
+     "sec": 28,
+     "for": 0,
+     "against": 3,
+     "margin": -3,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "関野"
+      },
+      {
+       "jersey": "16",
+       "name": "大崎"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "30",
+       "name": "富永"
+      }
+     ],
+     "sec": 7,
+     "for": 1,
+     "against": 0,
+     "margin": 1,
+     "stints": 1
+    },
+    {
+     "lineup": [
+      {
+       "jersey": "1",
+       "name": "関野"
+      },
+      {
+       "jersey": "12",
+       "name": "市場"
+      },
+      {
+       "jersey": "7",
+       "name": "ボールデン"
+      },
+      {
+       "jersey": "2",
+       "name": "ラモス"
+      },
+      {
+       "jersey": "3",
+       "name": "クラーク"
+      }
+     ],
+     "sec": 5,
+     "for": 3,
+     "against": 0,
+     "margin": 3,
+     "stints": 1
+    }
+   ]
+  }
+ ],
+ "scoring": [
+  [
+   98,
+   0,
+   2,
+   "11",
+   "ジョンソン",
+   "2P"
+  ],
+  [
+   131,
+   0,
+   3,
+   "75",
+   "小酒部",
+   "3P"
+  ],
+  [
+   152,
+   1,
+   2,
+   "7",
+   "ボールデン",
+   "2P"
+  ],
+  [
+   170,
+   0,
+   2,
+   "75",
+   "小酒部",
+   "2P"
+  ],
+  [
+   197,
+   0,
+   3,
+   "11",
+   "ジョンソン",
+   "3P"
+  ],
+  [
+   252,
+   0,
+   1,
+   "75",
+   "小酒部",
+   "FT"
+  ],
+  [
+   252,
+   0,
+   1,
+   "75",
+   "小酒部",
+   "FT"
+  ],
+  [
+   268,
+   1,
+   2,
+   "21",
+   "ハーラー",
+   "2P"
+  ],
+  [
+   335,
+   1,
+   2,
+   "30",
+   "富永",
+   "2P"
+  ],
+  [
+   372,
+   1,
+   3,
+   "12",
+   "市場",
+   "3P"
+  ],
+  [
+   418,
+   0,
+   2,
+   "11",
+   "ジョンソン",
+   "2P"
+  ],
+  [
+   518,
+   0,
+   2,
+   "5",
+   "中村",
+   "2P"
+  ],
+  [
+   537,
+   1,
+   2,
+   "7",
+   "ボールデン",
+   "2P"
+  ],
+  [
+   553,
+   0,
+   2,
+   "47",
+   "オルブリッチ",
+   "2P"
+  ],
+  [
+   569,
+   1,
+   3,
+   "6",
+   "菊地",
+   "3P"
+  ],
+  [
+   610,
+   0,
+   3,
+   "2",
+   "大倉",
+   "3P"
+  ],
+  [
+   645,
+   0,
+   2,
+   "10",
+   "バランスキー",
+   "2P"
+  ],
+  [
+   661,
+   1,
+   2,
+   "3",
+   "クラーク",
+   "2P"
+  ],
+  [
+   681,
+   0,
+   1,
+   "47",
+   "オルブリッチ",
+   "FT"
+  ],
+  [
+   813,
+   1,
+   2,
+   "21",
+   "ハーラー",
+   "2P"
+  ],
+  [
+   858,
+   0,
+   1,
+   "75",
+   "小酒部",
+   "FT"
+  ],
+  [
+   872,
+   1,
+   1,
+   "30",
+   "富永",
+   "FT"
+  ],
+  [
+   872,
+   1,
+   1,
+   "30",
+   "富永",
+   "FT"
+  ],
+  [
+   884,
+   0,
+   2,
+   "75",
+   "小酒部",
+   "2P"
+  ],
+  [
+   895,
+   1,
+   2,
+   "30",
+   "富永",
+   "2P"
+  ],
+  [
+   956,
+   1,
+   1,
+   "30",
+   "富永",
+   "FT"
+  ],
+  [
+   956,
+   1,
+   1,
+   "30",
+   "富永",
+   "FT"
+  ],
+  [
+   968,
+   0,
+   2,
+   "75",
+   "小酒部",
+   "2P"
+  ],
+  [
+   997,
+   0,
+   2,
+   "11",
+   "ジョンソン",
+   "2P"
+  ],
+  [
+   1005,
+   1,
+   2,
+   "30",
+   "富永",
+   "2P"
+  ],
+  [
+   1039,
+   1,
+   3,
+   "30",
+   "富永",
+   "3P"
+  ],
+  [
+   1053,
+   0,
+   2,
+   "1",
+   "ホグ",
+   "2P"
+  ],
+  [
+   1063,
+   1,
+   2,
+   "30",
+   "富永",
+   "2P"
+  ],
+  [
+   1075,
+   0,
+   2,
+   "75",
+   "小酒部",
+   "2P"
+  ],
+  [
+   1092,
+   1,
+   2,
+   "7",
+   "ボールデン",
+   "2P"
+  ],
+  [
+   1105,
+   0,
+   1,
+   "22",
+   "ロシター",
+   "FT"
+  ],
+  [
+   1105,
+   0,
+   1,
+   "22",
+   "ロシター",
+   "FT"
+  ],
+  [
+   1118,
+   1,
+   1,
+   "30",
+   "富永",
+   "FT"
+  ],
+  [
+   1118,
+   1,
+   1,
+   "30",
+   "富永",
+   "FT"
+  ],
+  [
+   1128,
+   0,
+   3,
+   "9",
+   "安藤",
+   "3P"
+  ],
+  [
+   1191,
+   1,
+   2,
+   "12",
+   "市場",
+   "2P"
+  ],
+  [
+   1191,
+   1,
+   1,
+   "12",
+   "市場",
+   "FT"
+  ],
+  [
+   1196,
+   0,
+   1,
+   "11",
+   "ジョンソン",
+   "FT"
+  ],
+  [
+   1212,
+   1,
+   3,
+   "15",
+   "島谷",
+   "3P"
+  ],
+  [
+   1274,
+   1,
+   2,
+   "7",
+   "ボールデン",
+   "2P"
+  ],
+  [
+   1274,
+   1,
+   1,
+   "7",
+   "ボールデン",
+   "FT"
+  ],
+  [
+   1317,
+   1,
+   2,
+   "7",
+   "ボールデン",
+   "2P"
+  ],
+  [
+   1359,
+   1,
+   2,
+   "2",
+   "ラモス",
+   "2P"
+  ],
+  [
+   1373,
+   0,
+   1,
+   "11",
+   "ジョンソン",
+   "FT"
+  ],
+  [
+   1373,
+   0,
+   1,
+   "11",
+   "ジョンソン",
+   "FT"
+  ],
+  [
+   1446,
+   0,
+   2,
+   "47",
+   "オルブリッチ",
+   "2P"
+  ],
+  [
+   1485,
+   0,
+   2,
+   "47",
+   "オルブリッチ",
+   "2P"
+  ],
+  [
+   1505,
+   1,
+   2,
+   "3",
+   "クラーク",
+   "2P"
+  ],
+  [
+   1543,
+   1,
+   2,
+   "21",
+   "ハーラー",
+   "2P"
+  ],
+  [
+   1576,
+   1,
+   2,
+   "21",
+   "ハーラー",
+   "2P"
+  ],
+  [
+   1619,
+   0,
+   2,
+   "11",
+   "ジョンソン",
+   "2P"
+  ],
+  [
+   1639,
+   1,
+   2,
+   "30",
+   "富永",
+   "2P"
+  ],
+  [
+   1656,
+   0,
+   2,
+   "47",
+   "オルブリッチ",
+   "2P"
+  ],
+  [
+   1672,
+   0,
+   2,
+   "11",
+   "ジョンソン",
+   "2P"
+  ],
+  [
+   1702,
+   0,
+   1,
+   "11",
+   "ジョンソン",
+   "FT"
+  ],
+  [
+   1716,
+   1,
+   2,
+   "21",
+   "ハーラー",
+   "2P"
+  ],
+  [
+   1738,
+   0,
+   3,
+   "1",
+   "ホグ",
+   "3P"
+  ],
+  [
+   1754,
+   1,
+   1,
+   "21",
+   "ハーラー",
+   "FT"
+  ],
+  [
+   1761,
+   0,
+   2,
+   "1",
+   "ホグ",
+   "2P"
+  ],
+  [
+   1794,
+   0,
+   3,
+   "1",
+   "ホグ",
+   "3P"
+  ],
+  [
+   1843,
+   1,
+   2,
+   "7",
+   "ボールデン",
+   "2P"
+  ],
+  [
+   1901,
+   1,
+   2,
+   "21",
+   "ハーラー",
+   "2P"
+  ],
+  [
+   2071,
+   0,
+   1,
+   "9",
+   "安藤",
+   "FT"
+  ],
+  [
+   2077,
+   1,
+   1,
+   "21",
+   "ハーラー",
+   "FT"
+  ],
+  [
+   2077,
+   1,
+   1,
+   "21",
+   "ハーラー",
+   "FT"
+  ],
+  [
+   2092,
+   0,
+   3,
+   "75",
+   "小酒部",
+   "3P"
+  ],
+  [
+   2111,
+   1,
+   2,
+   "2",
+   "ラモス",
+   "2P"
+  ],
+  [
+   2155,
+   0,
+   2,
+   "75",
+   "小酒部",
+   "2P"
+  ],
+  [
+   2166,
+   1,
+   3,
+   "30",
+   "富永",
+   "3P"
+  ],
+  [
+   2199,
+   1,
+   2,
+   "21",
+   "ハーラー",
+   "2P"
+  ],
+  [
+   2214,
+   0,
+   3,
+   "47",
+   "オルブリッチ",
+   "3P"
+  ],
+  [
+   2227,
+   1,
+   2,
+   "30",
+   "富永",
+   "2P"
+  ],
+  [
+   2247,
+   0,
+   2,
+   "47",
+   "オルブリッチ",
+   "2P"
+  ],
+  [
+   2266,
+   1,
+   2,
+   "21",
+   "ハーラー",
+   "2P"
+  ],
+  [
+   2305,
+   0,
+   3,
+   "75",
+   "小酒部",
+   "3P"
+  ],
+  [
+   2326,
+   1,
+   3,
+   "30",
+   "富永",
+   "3P"
+  ],
+  [
+   2329,
+   0,
+   1,
+   "47",
+   "オルブリッチ",
+   "FT"
+  ],
+  [
+   2329,
+   0,
+   1,
+   "47",
+   "オルブリッチ",
+   "FT"
+  ],
+  [
+   2345,
+   1,
+   3,
+   "3",
+   "クラーク",
+   "3P"
+  ],
+  [
+   2373,
+   1,
+   2,
+   "30",
+   "富永",
+   "2P"
+  ],
+  [
+   2376,
+   1,
+   1,
+   "3",
+   "クラーク",
+   "FT"
+  ],
+  [
+   2376,
+   1,
+   1,
+   "3",
+   "クラーク",
+   "FT"
+  ],
+  [
+   2387,
+   1,
+   1,
+   "12",
+   "市場",
+   "FT"
+  ]
+ ],
+ "corrections": [],
+ "generatedAt": "2026-12-13T07:37:32+00:00"
+}
